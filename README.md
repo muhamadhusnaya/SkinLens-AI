@@ -38,3 +38,13 @@ jupyter notebook notebooks/v1/
 
 ## Notes
 Raw datasets, virtual environments, and `*.pth` model weights are not uploaded to GitHub.
+
+## Credits
+Tim Peneliti:
+- Muhamad Husnaya
+- Elisabet Cynthia A
+- Tyas Imandri P
+- Adit Ulil A
+
+## Research license
+This repository is intended for private academic research and experiment documentation. Dataset usage follows the original dataset provider terms.
