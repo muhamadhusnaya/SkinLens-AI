@@ -41,10 +41,10 @@ Raw datasets, virtual environments, and `*.pth` model weights are not uploaded t
 
 ## Credits
 Tim Peneliti:
-- Muhamad Husnaya
-- Elisabet Cynthia A
-- Tyas Imandri P
-- Adit Ulil A
+- Muhamad Husnaya — [LinkedIn](https://www.linkedin.com/in/username)
+- Elisabet Cynthia A — [LinkedIn](https://www.linkedin.com/in/username)
+- Tyas Imandri P — [LinkedIn](https://www.linkedin.com/in/username)
+- Adit Ulil A — [LinkedIn](https://www.linkedin.com/in/username)
 
 ## Research license
 This repository is intended for private academic research and experiment documentation. Dataset usage follows the original dataset provider terms.
