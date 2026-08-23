@@ -6,26 +6,29 @@ __pycache__/
 venv/
 .env/
 ENV/
+app/venv/
+hf_deployment/venv/
+
 # Jupyter
 .ipynb_checkpoints/
+
 # Data
 /dataverse_files/
 /data/*
 !data/dataset_info.txt
-# Model weights (exclude from repo, use LFS if needed)
+
+# Model weights
 *.pth
-# Large outputs (keep curated results only)
-outputs/
-# Deployment / web app code (not needed for research)
-app/
-hf_deployment/
-# Analisa folder (extra reports)
-analisa/
-# Asset image
-gambar-asset.jpeg
-# Docs – keep only research pipeline
+
+# Local working folders that are not part of the repo scope
+/hf_deployment/
+/analisa/
+/gambar-asset.jpeg
+
+# Docs - keep only the research pipeline
 /docs/*
 !docs/research_pipeline.md
+
 # OS files
 .DS_Store
 Thumbs.db

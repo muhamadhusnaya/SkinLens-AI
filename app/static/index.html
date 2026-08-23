@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>SKINLENS AI - Clinical Diagnostic Portal</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Geist:wght@400;500&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="font-sans overflow-x-hidden relative">
+
+<!-- Loading Overlay -->
+<div id="loadingOverlay" class="fixed inset-0 bg-white/80 backdrop-blur-sm z-[100] flex flex-col items-center justify-center">
+    <div class="w-12 h-12 border-4 border-primary border-t-transparent rounded-full animate-spin mb-4"></div>
+    <p class="text-xl text-primary font-bold">Menganalisis Citra...</p>
+</div>
+
+<header class="bg-surface-bright border-b border-outline-variant w-full h-16 sticky top-0 z-50">
+    <div class="flex justify-between items-center px-10 w-full max-w-[1280px] mx-auto h-full">
+        <div class="font-bold text-[28px] tracking-tight text-primary flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">biotech</span>
+            <span>SKINLENS AI</span>
+        </div>
+        <div class="flex items-center gap-6">
+            <button class="p-1 rounded-full hover:bg-blue-50 transition-colors flex items-center justify-center">
+                <span class="material-symbols-outlined text-on-surface">account_circle</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="max-w-[1280px] mx-auto px-10 py-12">
+    <section class="text-center mb-12">
+        <h1 class="text-[32px] font-semibold text-on-surface mb-4">Analisis Lesi Kulit Berbasis Kecerdasan Buatan (AI)</h1>
+        <p class="text-on-surface-variant max-w-2xl mx-auto mb-4 text-base">Sistem analisis dermatologis tingkat lanjut yang dirancang untuk mendukung profesional medis dalam mendeteksi dan memantau perkembangan lesi kulit dengan presisi tinggi.</p>
+        <h2 class="text-base text-primary max-w-3xl mx-auto font-medium">Unggah gambar dermatoskopi untuk memperoleh segmentasi lesi secara otomatis menggunakan arsitektur ResUNet dan CBAM ResUNet yang telah divalidasi.</h2>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-12 xl:col-span-8 space-y-6">
+            <div class="bg-white border border-outline-variant rounded-xl p-6 shadow-sm">
+                <div class="clinical-upload-zone bg-blue-50/50 rounded-lg h-[320px] flex flex-col items-center justify-center cursor-pointer hover:bg-blue-50 transition-all group border-0 relative" id="drop-zone">
+                    <input accept="image/*" class="hidden" id="file-input" type="file"/>
+                    <img id="image-preview" src="" class="absolute inset-0 w-full h-full object-contain hidden rounded-lg p-2" />
+                    <div id="drop-content" class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-primary text-3xl">cloud_upload</span>
+                        </div>
+                        <p class="text-lg font-medium text-on-surface mb-2" id="drop-text">Klik atau Drag & Drop gambar di sini</p>
+                        <p class="text-gray-500 text-sm italic">catatan : Pastikan gambar berupa citra dermatoskopi yang jelas.</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 border-t border-outline-variant pt-6">
+                    <p class="text-sm font-semibold text-gray-500 uppercase mb-4 tracking-wide">Atau pilih dari Dataset Uji (ISIC 2018)</p>
+                    <div class="grid grid-cols-3 gap-6">
+                        <div class="dataset-thumb relative cursor-pointer overflow-hidden rounded-lg border-2 border-transparent bg-gray-50" data-idx="1">
+                            <img alt="Sample 1" class="w-full h-full object-cover" src="samples/sample1_ori.jpg"/>
+                        </div>
+                        <div class="dataset-thumb relative cursor-pointer overflow-hidden rounded-lg border-2 border-transparent bg-gray-50" data-idx="2">
+                            <img alt="Sample 2" class="w-full h-full object-cover" src="samples/sample2_ori.jpg"/>
+                        </div>
+                        <div class="dataset-thumb relative cursor-pointer overflow-hidden rounded-lg border-2 border-transparent bg-gray-50" data-idx="3">
+                            <img alt="Sample 3" class="w-full h-full object-cover" src="samples/sample3_ori.jpg"/>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 flex flex-col md:flex-row gap-6 items-end">
+                    <div class="flex-grow w-full">
+                        <label class="block text-sm font-semibold text-gray-500 mb-2 uppercase tracking-wide">Pilih Model</label>
+                        <div class="relative">
+                            <select id="model-select" class="w-full h-12 bg-gray-50 border border-gray-300 rounded-lg px-4 text-on-surface focus:ring-2 focus:ring-primary focus:border-primary appearance-none cursor-pointer font-medium">
+                                <option value="cbam">ResUNet + CBAM (Rekomendasi)</option>
+                                <option value="resunet">ResUNet Standard</option>
+                            </select>
+                            <!-- <div class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none">
+                                <span class="material-symbols-outlined text-gray-500">expand_more</span>
+                            </div> -->
+                        </div>
+                    </div>
+                    <button id="analyze-btn" class="w-full md:w-auto h-12 px-10 bg-primary text-white font-bold rounded-lg hover:bg-blue-700 active:scale-95 transition-all flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                        <span class="material-symbols-outlined">play_arrow</span>
+                        Mulai Analisis
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-12 xl:col-span-4 space-y-6">
+            <div class="bg-white border border-outline-variant rounded-xl overflow-hidden shadow-sm">
+                <div class="bg-gray-50 px-6 py-3 border-b border-outline-variant">
+                    <span class="text-sm font-semibold text-gray-500 uppercase tracking-wide">Informasi Diagnostik</span>
+                </div>
+                <div class="p-6 space-y-5">
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-primary mt-1">monitor_heart</span>
+                        <div>
+                            <p class="font-bold text-on-surface text-sm">Portal Diagnostik Cerdas</p>
+                            <p class="text-gray-500 text-sm mt-1 leading-relaxed">Platform analisis berbasis web untuk segmentasi otomatis lesi kulit, dirancang untuk membantu evaluasi medis secara instan dan akurat.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-blue-600 mt-1">memory</span>
+                        <div>
+                            <p class="font-bold text-on-surface text-sm">Arsitektur AI Ganda</p>
+                            <p class="text-gray-500 text-sm mt-1 leading-relaxed">Menyediakan dua model tangguh: <strong>ResUNet</strong> standar dan <strong>CBAM ResUNet</strong> (dilengkapi modul <em>attention</em> untuk menajamkan deteksi tepi lesi).</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-purple-600 mt-1">visibility</span>
+                        <div>
+                            <p class="font-bold text-on-surface text-sm">Explainable AI (Grad-CAM)</p>
+                            <p class="text-gray-500 text-sm mt-1 leading-relaxed">Dilengkapi <em>heatmap</em> Grad-CAM untuk memvisualisasikan area kulit mana yang menjadi fokus utama model AI dalam mengambil keputusan segmentasi.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-green-600 mt-1">verified</span>
+                        <div>
+                            <p class="font-bold text-on-surface text-sm">Validasi & Dataset</p>
+                            <p class="text-gray-500 text-sm mt-1 leading-relaxed">Model dilatih menggunakan dataset internasional <strong>HAM10000</strong> dan diuji pada dataset <strong>ISIC 2018</strong>, mencapai performa segmentasi yang tangguh.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative h-48 rounded-xl overflow-hidden group cursor-help border border-outline-variant">
+                <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('gambar-asset.jpeg')"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+                    <p class="text-white text-sm font-medium">Laboratorium AI Dermatoskopi Terintegrasi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Result Section -->
+    <section id="result-section" class="mt-12 space-y-6 hidden">
+        <div class="flex items-center gap-6">
+            <h3 class="text-2xl font-semibold text-on-surface">Hasil Analisis</h3>
+            <div class="h-[1px] flex-grow bg-gray-200"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            
+            <div class="bg-white border border-outline-variant rounded-xl overflow-hidden shadow-sm">
+                <div class="bg-gray-50 px-6 py-3 border-b border-outline-variant flex justify-between items-center">
+                    <span class="text-sm font-semibold text-gray-500 uppercase tracking-wide">Citra Asli</span>
+                    <span class="material-symbols-outlined text-gray-500 text-sm">photo_camera</span>
+                </div>
+                <div class="aspect-square bg-gray-100 relative overflow-hidden flex items-center justify-center p-4">
+                    <img id="res-original" class="object-contain w-full h-full shadow-sm rounded-sm" src=""/>
+                </div>
+            </div>
+
+            <div class="bg-white border border-outline-variant rounded-xl overflow-hidden shadow-sm" id="gt-container">
+                <div class="bg-gray-50 px-6 py-3 border-b border-outline-variant flex justify-between items-center">
+                    <span class="text-sm font-semibold text-gray-500 uppercase tracking-wide">Ground Truth (Masker Medis)</span>
+                    <span class="material-symbols-outlined text-gray-500 text-sm">verified_user</span>
+                </div>
+                <div class="aspect-square bg-gray-100 relative overflow-hidden flex items-center justify-center p-4">
+                    <img id="res-gt" class="object-contain w-full h-full shadow-sm rounded-sm" src=""/>
+                </div>
+            </div>
+
+            <div class="bg-white border-2 border-primary rounded-xl overflow-hidden shadow-md">
+                <div class="bg-blue-50 px-6 py-3 border-b border-blue-100 flex justify-between items-center">
+                    <span class="text-sm font-bold text-primary uppercase tracking-wide">Prediksi Segmentasi</span>
+                    <span class="material-symbols-outlined text-primary text-sm">analytics</span>
+                </div>
+                <div class="aspect-square bg-blue-50/50 relative overflow-hidden flex items-center justify-center p-4">
+                    <img id="res-mask" class="object-contain w-full h-full shadow-sm rounded-sm" src=""/>
+                </div>
+            </div>
+
+            <div class="bg-white border border-outline-variant rounded-xl overflow-hidden shadow-sm" id="gradcam-container">
+                <div class="bg-gray-50 px-6 py-3 border-b border-outline-variant flex justify-between items-center">
+                    <span class="text-sm font-semibold text-gray-500 uppercase tracking-wide">Grad-CAM Heatmap</span>
+                    <span class="material-symbols-outlined text-gray-500 text-sm">heat_pump</span>
+                </div>
+                <div class="aspect-square bg-gray-100 relative overflow-hidden flex items-center justify-center p-4">
+                    <img id="res-gradcam" class="object-contain w-full h-full shadow-sm rounded-sm" src=""/>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="mt-12 py-8 bg-white border-t border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-10 flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex flex-col gap-2">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-gray-400" style="font-variation-settings: 'FILL' 1;">biotech</span>
+                <span class="text-sm font-bold text-gray-400 uppercase tracking-widest">SKINLENS AI</span>
+            </div>
+            <p class="text-xs text-gray-400">Tim Peneliti: Muhamad Husnaya, Elisabet Cynthia A, Tyas Imandri P, Adit Ulil A</p>
+        </div>
+        <p class="text-sm text-gray-400 text-center md:text-right">© 2024 Clinical Diagnostic AI Portal. Dirancang untuk Presisi Medis.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

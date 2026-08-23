@@ -1,0 +1,27 @@
+body { 
+    background-color: #f8f9ff; 
+    color: #0b1c30; 
+    -webkit-font-smoothing: antialiased; 
+}
+
+.clinical-upload-zone { 
+    background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%230058bc' stroke-width='2' stroke-dasharray='8%2c 8' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e"); 
+}
+
+.material-symbols-outlined { 
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; 
+}
+
+.dataset-thumb { 
+    aspect-ratio: 1/1; 
+    transition: all 0.2s ease; 
+}
+
+.dataset-thumb:hover { 
+    transform: scale(1.05); 
+    border-color: #0058bc; 
+}
+
+#loadingOverlay { 
+    display: none; 
+}
