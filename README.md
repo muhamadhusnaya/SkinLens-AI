@@ -1,7 +1,13 @@
 # SkinLens-AI
 
+![SkinLens-AI interface](app/static/gambar-asset.jpeg)
+
 ## Overview
 Private research project for skin lesion segmentation using dermoscopic images. The local structure is kept as-is so the repository follows the working project layout.
+
+## Links
+- Dataset: https://www.kaggle.com/datasets/nightfury007/ham10000-isic2018-raw
+- Experiment website: https://huggingface.co/spaces/muhamadhusnaya/SkinLens-AI
 
 ## Repository structure
 - `app/` – working application code, model architecture, static files, and app requirements.
