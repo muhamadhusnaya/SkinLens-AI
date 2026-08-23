@@ -1,0 +1,692 @@
+5.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+5.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+5.8s 3 0.00s - to python to disable frozen modules.
+5.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+6.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.3s 7 0.00s - to python to disable frozen modules.
+6.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+23.3s 9 PyTorch Version  : 2.10.0+cu128
+23.3s 10 Timm Version     : 1.0.26
+23.3s 11 Device           : cuda
+23.3s 12 ACTIVE SEED      : 64
+23.3s 13 GPU Name         : Tesla T4
+23.3s 14 VRAM             : 14.56 GB
+23.3s 15 
+23.3s 16 Environment siap. Seluruh dependensi berhasil dimuat.
+23.5s 17 Checkpoint ResUNet akan disimpan ke: /kaggle/working/best_resunet_seed64.pth
+23.5s 18 Checkpoint CBAM    akan disimpan ke: /kaggle/working/best_cbam_resunet_seed64.pth
+55.3s 19 
+55.3s 20 Total citra ditemukan  : 10015
+55.3s 21 Pasangan valid (img+mask): 10015
+55.3s 22 
+55.3s 23 ─── Distribusi Dataset (Seed 64) ───
+55.3s 24 Training   : 8,012 sampel
+55.3s 25 Validation : 1,001 sampel
+55.3s 26 Test       : 1,002 sampel
+55.4s 27 Pipeline augmentasi (Train & Val) berhasil didefinisikan.
+56.7s 28 Kelas SkinLesionDataset berhasil didefinisikan.
+57.3s 29 Image batch shape : torch.Size([8, 3, 256, 256])
+57.3s 30 Mask batch shape  : torch.Size([8, 1, 256, 256])
+57.3s 31 DataLoader berhasil dikonfigurasi.
+57.4s 32 ResUNet didefinisikan.
+57.5s 33 CBAM-ResUNet didefinisikan.
+57.5s 34 Metrics defined.
+61.7s 35 
+61.7s 36 [ResUNet (Seed 64)] Epoch 1/100
+418.4s 37 Train Loss: 0.8356 | Val Loss: 0.6806 | Val Dice: 0.8942
+418.4s 38 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+418.4s 39 
+418.4s 40 [ResUNet (Seed 64)] Epoch 2/100
+650.1s 41 Train Loss: 0.6648 | Val Loss: 0.6016 | Val Dice: 0.9077
+650.1s 42 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+650.1s 43 
+650.1s 44 [ResUNet (Seed 64)] Epoch 3/100
+875.1s 45 Train Loss: 0.5996 | Val Loss: 0.5437 | Val Dice: 0.9164
+875.1s 46 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+875.1s 47 
+875.1s 48 [ResUNet (Seed 64)] Epoch 4/100
+1101.7s 49 Train Loss: 0.5505 | Val Loss: 0.4977 | Val Dice: 0.9184
+1101.7s 50 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+1101.7s 51 
+1101.7s 52 [ResUNet (Seed 64)] Epoch 5/100
+1323.1s 53 Train Loss: 0.5048 | Val Loss: 0.4724 | Val Dice: 0.9219
+1323.1s 54 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+1323.1s 55 
+1323.1s 56 [ResUNet (Seed 64)] Epoch 6/100
+1548.1s 57 Train Loss: 0.4635 | Val Loss: 0.4476 | Val Dice: 0.9215
+1548.1s 58 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+1548.1s 59 
+1548.1s 60 [ResUNet (Seed 64)] Epoch 7/100
+1784.7s 61 Train Loss: 0.4291 | Val Loss: 0.3987 | Val Dice: 0.9288
+1784.7s 62 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+1784.7s 63 
+1784.7s 64 [ResUNet (Seed 64)] Epoch 8/100
+2004.0s 65 Train Loss: 0.3990 | Val Loss: 0.3723 | Val Dice: 0.9291
+2004.2s 66 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+2004.2s 67 
+2004.2s 68 [ResUNet (Seed 64)] Epoch 9/100
+2227.5s 69 Train Loss: 0.3687 | Val Loss: 0.3375 | Val Dice: 0.9305
+2227.6s 70 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+2227.6s 71 
+2227.6s 72 [ResUNet (Seed 64)] Epoch 10/100
+2452.5s 73 Train Loss: 0.3399 | Val Loss: 0.3285 | Val Dice: 0.9301
+2452.5s 74 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+2452.5s 75 
+2452.5s 76 [ResUNet (Seed 64)] Epoch 11/100
+2678.4s 77 Train Loss: 0.3155 | Val Loss: 0.2975 | Val Dice: 0.9322
+2678.4s 78 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+2678.4s 79 
+2678.4s 80 [ResUNet (Seed 64)] Epoch 12/100
+2908.2s 81 Train Loss: 0.2959 | Val Loss: 0.2900 | Val Dice: 0.9328
+2908.2s 82 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+2908.2s 83 
+2908.2s 84 [ResUNet (Seed 64)] Epoch 13/100
+3128.9s 85 Train Loss: 0.2753 | Val Loss: 0.2737 | Val Dice: 0.9337
+3128.9s 86 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+3128.9s 87 
+3128.9s 88 [ResUNet (Seed 64)] Epoch 14/100
+3349.4s 89 Train Loss: 0.2607 | Val Loss: 0.2552 | Val Dice: 0.9317
+3349.4s 90 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+3349.4s 91 
+3349.4s 92 [ResUNet (Seed 64)] Epoch 15/100
+3575.8s 93 Train Loss: 0.2454 | Val Loss: 0.2380 | Val Dice: 0.9348
+3575.8s 94 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+3575.8s 95 
+3575.8s 96 [ResUNet (Seed 64)] Epoch 16/100
+3801.1s 97 Train Loss: 0.2338 | Val Loss: 0.2308 | Val Dice: 0.9356
+3801.1s 98 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+3801.1s 99 
+3801.1s 100 [ResUNet (Seed 64)] Epoch 17/100
+4025.1s 101 Train Loss: 0.2225 | Val Loss: 0.2387 | Val Dice: 0.9319
+4025.1s 102 
+4025.1s 103 [ResUNet (Seed 64)] Epoch 18/100
+4245.6s 104 Train Loss: 0.2099 | Val Loss: 0.2126 | Val Dice: 0.9357
+4245.7s 105 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+4245.7s 106 
+4245.7s 107 [ResUNet (Seed 64)] Epoch 19/100
+4463.5s 108 Train Loss: 0.2009 | Val Loss: 0.1997 | Val Dice: 0.9371
+4463.5s 109 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+4463.5s 110 
+4463.5s 111 [ResUNet (Seed 64)] Epoch 20/100
+4681.9s 112 Train Loss: 0.1956 | Val Loss: 0.1947 | Val Dice: 0.9372
+4681.9s 113 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+4681.9s 114 
+4681.9s 115 [ResUNet (Seed 64)] Epoch 21/100
+4903.6s 116 Train Loss: 0.1892 | Val Loss: 0.1961 | Val Dice: 0.9374
+4903.6s 117 
+4903.6s 118 [ResUNet (Seed 64)] Epoch 22/100
+5121.2s 119 Train Loss: 0.1835 | Val Loss: 0.1871 | Val Dice: 0.9375
+5121.2s 120 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+5121.2s 121 
+5121.2s 122 [ResUNet (Seed 64)] Epoch 23/100
+5340.4s 123 Train Loss: 0.1775 | Val Loss: 0.1828 | Val Dice: 0.9383
+5340.4s 124 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+5340.4s 125 
+5340.4s 126 [ResUNet (Seed 64)] Epoch 24/100
+5559.6s 127 Train Loss: 0.1744 | Val Loss: 0.1802 | Val Dice: 0.9381
+5559.7s 128 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+5559.7s 129 
+5559.7s 130 [ResUNet (Seed 64)] Epoch 25/100
+5783.5s 131 Train Loss: 0.1684 | Val Loss: 0.1747 | Val Dice: 0.9386
+5783.5s 132 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+5783.5s 133 
+5783.5s 134 [ResUNet (Seed 64)] Epoch 26/100
+6006.2s 135 Train Loss: 0.1669 | Val Loss: 0.1774 | Val Dice: 0.9390
+6006.2s 136 
+6006.2s 137 [ResUNet (Seed 64)] Epoch 27/100
+6231.9s 138 Train Loss: 0.1642 | Val Loss: 0.1703 | Val Dice: 0.9392
+6231.9s 139 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+6231.9s 140 
+6231.9s 141 [ResUNet (Seed 64)] Epoch 28/100
+6460.3s 142 Train Loss: 0.1611 | Val Loss: 0.1702 | Val Dice: 0.9388
+6460.4s 143 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+6460.4s 144 
+6460.4s 145 [ResUNet (Seed 64)] Epoch 29/100
+6682.7s 146 Train Loss: 0.1581 | Val Loss: 0.1670 | Val Dice: 0.9401
+6682.7s 147 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+6682.7s 148 
+6682.7s 149 [ResUNet (Seed 64)] Epoch 30/100
+6901.6s 150 Train Loss: 0.1549 | Val Loss: 0.1691 | Val Dice: 0.9378
+6901.6s 151 
+6901.6s 152 [ResUNet (Seed 64)] Epoch 31/100
+7120.3s 153 Train Loss: 0.1543 | Val Loss: 0.1630 | Val Dice: 0.9400
+7120.3s 154 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+7120.3s 155 
+7120.3s 156 [ResUNet (Seed 64)] Epoch 32/100
+7340.2s 157 Train Loss: 0.1519 | Val Loss: 0.1646 | Val Dice: 0.9399
+7340.2s 158 
+7340.2s 159 [ResUNet (Seed 64)] Epoch 33/100
+7557.3s 160 Train Loss: 0.1493 | Val Loss: 0.1638 | Val Dice: 0.9401
+7557.3s 161 
+7557.3s 162 [ResUNet (Seed 64)] Epoch 34/100
+7775.4s 163 Train Loss: 0.1486 | Val Loss: 0.1632 | Val Dice: 0.9399
+7775.4s 164 
+7775.4s 165 [ResUNet (Seed 64)] Epoch 35/100
+7998.3s 166 Train Loss: 0.1469 | Val Loss: 0.1642 | Val Dice: 0.9393
+7998.3s 167 
+7998.3s 168 [ResUNet (Seed 64)] Epoch 36/100
+8222.9s 169 Train Loss: 0.1455 | Val Loss: 0.1676 | Val Dice: 0.9380
+8222.9s 170 
+8222.9s 171 [ResUNet (Seed 64)] Epoch 37/100
+8447.0s 172 Train Loss: 0.1462 | Val Loss: 0.1580 | Val Dice: 0.9412
+8447.1s 173 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+8447.1s 174 
+8447.1s 175 [ResUNet (Seed 64)] Epoch 38/100
+8668.1s 176 Train Loss: 0.1439 | Val Loss: 0.1597 | Val Dice: 0.9404
+8668.1s 177 
+8668.1s 178 [ResUNet (Seed 64)] Epoch 39/100
+8889.4s 179 Train Loss: 0.1449 | Val Loss: 0.1604 | Val Dice: 0.9405
+8889.4s 180 
+8889.4s 181 [ResUNet (Seed 64)] Epoch 40/100
+9111.2s 182 Train Loss: 0.1420 | Val Loss: 0.1615 | Val Dice: 0.9400
+9111.2s 183 
+9111.2s 184 [ResUNet (Seed 64)] Epoch 41/100
+9333.7s 185 Train Loss: 0.1405 | Val Loss: 0.1573 | Val Dice: 0.9414
+9333.7s 186 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+9333.7s 187 
+9333.7s 188 [ResUNet (Seed 64)] Epoch 42/100
+9556.6s 189 Train Loss: 0.1403 | Val Loss: 0.1573 | Val Dice: 0.9410
+9556.6s 190 
+9556.6s 191 [ResUNet (Seed 64)] Epoch 43/100
+9778.0s 192 Train Loss: 0.1398 | Val Loss: 0.1556 | Val Dice: 0.9417
+9778.1s 193 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+9778.1s 194 
+9778.1s 195 [ResUNet (Seed 64)] Epoch 44/100
+10000.5s 196 Train Loss: 0.1385 | Val Loss: 0.1553 | Val Dice: 0.9420
+10000.5s 197 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+10000.5s 198 
+10000.5s 199 [ResUNet (Seed 64)] Epoch 45/100
+10221.1s 200 Train Loss: 0.1371 | Val Loss: 0.1534 | Val Dice: 0.9425
+10221.1s 201 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+10221.1s 202 
+10221.1s 203 [ResUNet (Seed 64)] Epoch 46/100
+10440.7s 204 Train Loss: 0.1371 | Val Loss: 0.1531 | Val Dice: 0.9424
+10440.7s 205 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+10440.7s 206 
+10440.7s 207 [ResUNet (Seed 64)] Epoch 47/100
+10663.2s 208 Train Loss: 0.1361 | Val Loss: 0.1537 | Val Dice: 0.9422
+10663.2s 209 
+10663.2s 210 [ResUNet (Seed 64)] Epoch 48/100
+10885.3s 211 Train Loss: 0.1375 | Val Loss: 0.1590 | Val Dice: 0.9405
+10885.3s 212 
+10885.3s 213 [ResUNet (Seed 64)] Epoch 49/100
+11107.1s 214 Train Loss: 0.1350 | Val Loss: 0.1541 | Val Dice: 0.9426
+11107.1s 215 
+11107.1s 216 [ResUNet (Seed 64)] Epoch 50/100
+11328.9s 217 Train Loss: 0.1354 | Val Loss: 0.1528 | Val Dice: 0.9431
+11328.9s 218 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+11328.9s 219 
+11328.9s 220 [ResUNet (Seed 64)] Epoch 51/100
+11548.7s 221 Train Loss: 0.1344 | Val Loss: 0.1521 | Val Dice: 0.9433
+11548.7s 222 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+11548.7s 223 
+11548.7s 224 [ResUNet (Seed 64)] Epoch 52/100
+11768.8s 225 Train Loss: 0.1332 | Val Loss: 0.1518 | Val Dice: 0.9431
+11768.9s 226 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+11768.9s 227 
+11768.9s 228 [ResUNet (Seed 64)] Epoch 53/100
+11988.1s 229 Train Loss: 0.1333 | Val Loss: 0.1546 | Val Dice: 0.9427
+11988.1s 230 
+11988.1s 231 [ResUNet (Seed 64)] Epoch 54/100
+12207.5s 232 Train Loss: 0.1336 | Val Loss: 0.1509 | Val Dice: 0.9435
+12207.5s 233 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+12207.5s 234 
+12207.5s 235 [ResUNet (Seed 64)] Epoch 55/100
+12426.6s 236 Train Loss: 0.1318 | Val Loss: 0.1516 | Val Dice: 0.9436
+12426.6s 237 
+12426.6s 238 [ResUNet (Seed 64)] Epoch 56/100
+12645.1s 239 Train Loss: 0.1316 | Val Loss: 0.1539 | Val Dice: 0.9426
+12645.1s 240 
+12645.1s 241 [ResUNet (Seed 64)] Epoch 57/100
+12865.5s 242 Train Loss: 0.1304 | Val Loss: 0.1516 | Val Dice: 0.9436
+12865.5s 243 
+12865.5s 244 [ResUNet (Seed 64)] Epoch 58/100
+13095.8s 245 Train Loss: 0.1316 | Val Loss: 0.1531 | Val Dice: 0.9433
+13095.8s 246 
+13095.8s 247 [ResUNet (Seed 64)] Epoch 59/100
+13325.7s 248 Train Loss: 0.1306 | Val Loss: 0.1531 | Val Dice: 0.9434
+13325.7s 249 
+13325.7s 250 [ResUNet (Seed 64)] Epoch 60/100
+13557.1s 251 Train Loss: 0.1288 | Val Loss: 0.1492 | Val Dice: 0.9441
+13557.1s 252 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+13557.1s 253 
+13557.1s 254 [ResUNet (Seed 64)] Epoch 61/100
+13784.6s 255 Train Loss: 0.1284 | Val Loss: 0.1490 | Val Dice: 0.9447
+13784.6s 256 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+13784.6s 257 
+13784.6s 258 [ResUNet (Seed 64)] Epoch 62/100
+14008.4s 259 Train Loss: 0.1286 | Val Loss: 0.1480 | Val Dice: 0.9448
+14008.5s 260 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+14008.5s 261 
+14008.5s 262 [ResUNet (Seed 64)] Epoch 63/100
+14231.2s 263 Train Loss: 0.1282 | Val Loss: 0.1543 | Val Dice: 0.9426
+14231.2s 264 
+14231.2s 265 [ResUNet (Seed 64)] Epoch 64/100
+14454.2s 266 Train Loss: 0.1277 | Val Loss: 0.1501 | Val Dice: 0.9444
+14454.2s 267 
+14454.2s 268 [ResUNet (Seed 64)] Epoch 65/100
+14677.4s 269 Train Loss: 0.1272 | Val Loss: 0.1502 | Val Dice: 0.9435
+14677.4s 270 
+14677.4s 271 [ResUNet (Seed 64)] Epoch 66/100
+14899.7s 272 Train Loss: 0.1265 | Val Loss: 0.1469 | Val Dice: 0.9453
+14899.7s 273 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+14899.7s 274 
+14899.7s 275 [ResUNet (Seed 64)] Epoch 67/100
+15123.2s 276 Train Loss: 0.1263 | Val Loss: 0.1464 | Val Dice: 0.9451
+15123.2s 277 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+15123.2s 278 
+15123.2s 279 [ResUNet (Seed 64)] Epoch 68/100
+15345.9s 280 Train Loss: 0.1264 | Val Loss: 0.1498 | Val Dice: 0.9439
+15345.9s 281 
+15345.9s 282 [ResUNet (Seed 64)] Epoch 69/100
+15567.6s 283 Train Loss: 0.1247 | Val Loss: 0.1498 | Val Dice: 0.9439
+15567.6s 284 
+15567.6s 285 [ResUNet (Seed 64)] Epoch 70/100
+15793.5s 286 Train Loss: 0.1253 | Val Loss: 0.1493 | Val Dice: 0.9442
+15793.5s 287 
+15793.5s 288 [ResUNet (Seed 64)] Epoch 71/100
+16019.7s 289 Train Loss: 0.1252 | Val Loss: 0.1489 | Val Dice: 0.9439
+16019.7s 290 
+16019.7s 291 [ResUNet (Seed 64)] Epoch 72/100
+16241.0s 292 Train Loss: 0.1242 | Val Loss: 0.1486 | Val Dice: 0.9446
+16241.0s 293 
+16241.0s 294 [ResUNet (Seed 64)] Epoch 73/100
+16463.7s 295 Train Loss: 0.1242 | Val Loss: 0.1490 | Val Dice: 0.9446
+16463.7s 296 
+16463.7s 297 [ResUNet (Seed 64)] Epoch 74/100
+16702.6s 298 Train Loss: 0.1237 | Val Loss: 0.1535 | Val Dice: 0.9436
+16702.6s 299 
+16702.6s 300 [ResUNet (Seed 64)] Epoch 75/100
+16927.9s 301 Train Loss: 0.1220 | Val Loss: 0.1506 | Val Dice: 0.9442
+16927.9s 302 
+16927.9s 303 [ResUNet (Seed 64)] Epoch 76/100
+17149.4s 304 Train Loss: 0.1227 | Val Loss: 0.1499 | Val Dice: 0.9442
+17149.4s 305 
+17149.4s 306 [ResUNet (Seed 64)] Epoch 77/100
+17368.9s 307 Train Loss: 0.1227 | Val Loss: 0.1471 | Val Dice: 0.9458
+17368.9s 308 
+17368.9s 309 [ResUNet (Seed 64)] Epoch 78/100
+17586.8s 310 Train Loss: 0.1210 | Val Loss: 0.1480 | Val Dice: 0.9447
+17586.8s 311 
+17586.8s 312 [ResUNet (Seed 64)] Epoch 79/100
+17805.3s 313 Train Loss: 0.1226 | Val Loss: 0.1507 | Val Dice: 0.9442
+17805.3s 314 
+17805.3s 315 [ResUNet (Seed 64)] Epoch 80/100
+18032.8s 316 Train Loss: 0.1219 | Val Loss: 0.1478 | Val Dice: 0.9454
+18032.8s 317 
+18032.8s 318 [ResUNet (Seed 64)] Epoch 81/100
+18253.1s 319 Train Loss: 0.1221 | Val Loss: 0.1463 | Val Dice: 0.9456
+18253.1s 320 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+18253.1s 321 
+18253.1s 322 [ResUNet (Seed 64)] Epoch 82/100
+18476.0s 323 Train Loss: 0.1206 | Val Loss: 0.1494 | Val Dice: 0.9451
+18476.0s 324 
+18476.0s 325 [ResUNet (Seed 64)] Epoch 83/100
+18697.6s 326 Train Loss: 0.1187 | Val Loss: 0.1479 | Val Dice: 0.9453
+18697.6s 327 
+18697.6s 328 [ResUNet (Seed 64)] Epoch 84/100
+18919.9s 329 Train Loss: 0.1201 | Val Loss: 0.1462 | Val Dice: 0.9457
+18919.9s 330 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+18919.9s 331 
+18919.9s 332 [ResUNet (Seed 64)] Epoch 85/100
+19141.8s 333 Train Loss: 0.1182 | Val Loss: 0.1475 | Val Dice: 0.9456
+19141.8s 334 
+19141.8s 335 [ResUNet (Seed 64)] Epoch 86/100
+19364.1s 336 Train Loss: 0.1192 | Val Loss: 0.1438 | Val Dice: 0.9461
+19364.1s 337 >>> Model saved to /kaggle/working/best_resunet_seed64.pth
+19364.1s 338 
+19364.1s 339 [ResUNet (Seed 64)] Epoch 87/100
+19585.7s 340 Train Loss: 0.1181 | Val Loss: 0.1483 | Val Dice: 0.9452
+19585.7s 341 
+19585.7s 342 [ResUNet (Seed 64)] Epoch 88/100
+19804.3s 343 Train Loss: 0.1192 | Val Loss: 0.1466 | Val Dice: 0.9456
+19804.3s 344 
+19804.3s 345 [ResUNet (Seed 64)] Epoch 89/100
+20023.0s 346 Train Loss: 0.1185 | Val Loss: 0.1499 | Val Dice: 0.9454
+20023.0s 347 
+20023.0s 348 [ResUNet (Seed 64)] Epoch 90/100
+20239.5s 349 Train Loss: 0.1189 | Val Loss: 0.1486 | Val Dice: 0.9449
+20239.5s 350 
+20239.5s 351 [ResUNet (Seed 64)] Epoch 91/100
+20456.8s 352 Train Loss: 0.1188 | Val Loss: 0.1488 | Val Dice: 0.9454
+20456.8s 353 
+20456.8s 354 [ResUNet (Seed 64)] Epoch 92/100
+20674.2s 355 Train Loss: 0.1168 | Val Loss: 0.1481 | Val Dice: 0.9454
+20674.2s 356 
+20674.2s 357 [ResUNet (Seed 64)] Epoch 93/100
+20893.0s 358 Train Loss: 0.1168 | Val Loss: 0.1474 | Val Dice: 0.9452
+20893.0s 359 
+20893.0s 360 [ResUNet (Seed 64)] Epoch 94/100
+21115.1s 361 Train Loss: 0.1176 | Val Loss: 0.1485 | Val Dice: 0.9452
+21115.1s 362 
+21115.1s 363 [ResUNet (Seed 64)] Epoch 95/100
+21343.2s 364 Train Loss: 0.1160 | Val Loss: 0.1447 | Val Dice: 0.9461
+21343.2s 365 
+21343.2s 366 [ResUNet (Seed 64)] Epoch 96/100
+21581.2s 367 Train Loss: 0.1154 | Val Loss: 0.1462 | Val Dice: 0.9459
+21581.2s 368 
+21581.2s 369 [ResUNet (Seed 64)] Epoch 97/100
+21820.3s 370 Train Loss: 0.1159 | Val Loss: 0.1533 | Val Dice: 0.9442
+21820.3s 371 
+21820.3s 372 [ResUNet (Seed 64)] Epoch 98/100
+22049.2s 373 Train Loss: 0.1160 | Val Loss: 0.1533 | Val Dice: 0.9448
+22049.2s 374 
+22049.2s 375 [ResUNet (Seed 64)] Epoch 99/100
+22270.1s 376 Train Loss: 0.1156 | Val Loss: 0.1491 | Val Dice: 0.9452
+22270.1s 377 
+22270.1s 378 [ResUNet (Seed 64)] Epoch 100/100
+22492.2s 379 Train Loss: 0.1160 | Val Loss: 0.1468 | Val Dice: 0.9457
+22493.2s 380 
+22493.2s 381 [CBAM-ResUNet (Seed 64)] Epoch 1/100
+22720.2s 382 Train Loss: 1.2040 | Val Loss: 1.0981 | Val Dice: 0.7587
+22720.2s 383 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+22720.2s 384 
+22720.2s 385 [CBAM-ResUNet (Seed 64)] Epoch 2/100
+22946.1s 386 Train Loss: 1.0361 | Val Loss: 0.9219 | Val Dice: 0.8484
+22946.2s 387 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+22946.2s 388 
+22946.2s 389 [CBAM-ResUNet (Seed 64)] Epoch 3/100
+23172.2s 390 Train Loss: 0.8514 | Val Loss: 0.7682 | Val Dice: 0.8663
+23172.2s 391 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+23172.2s 392 
+23172.2s 393 [CBAM-ResUNet (Seed 64)] Epoch 4/100
+23399.0s 394 Train Loss: 0.7496 | Val Loss: 0.7071 | Val Dice: 0.8763
+23399.0s 395 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+23399.0s 396 
+23399.0s 397 [CBAM-ResUNet (Seed 64)] Epoch 5/100
+23624.4s 398 Train Loss: 0.6740 | Val Loss: 0.6329 | Val Dice: 0.8931
+23624.4s 399 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+23624.4s 400 
+23624.4s 401 [CBAM-ResUNet (Seed 64)] Epoch 6/100
+23849.7s 402 Train Loss: 0.6082 | Val Loss: 0.5554 | Val Dice: 0.9116
+23849.7s 403 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+23849.7s 404 
+23849.7s 405 [CBAM-ResUNet (Seed 64)] Epoch 7/100
+24074.1s 406 Train Loss: 0.5534 | Val Loss: 0.5281 | Val Dice: 0.9201
+24074.1s 407 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+24074.1s 408 
+24074.1s 409 [CBAM-ResUNet (Seed 64)] Epoch 8/100
+24299.4s 410 Train Loss: 0.5025 | Val Loss: 0.4759 | Val Dice: 0.9224
+24299.4s 411 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+24299.4s 412 
+24299.4s 413 [CBAM-ResUNet (Seed 64)] Epoch 9/100
+24523.7s 414 Train Loss: 0.4637 | Val Loss: 0.4522 | Val Dice: 0.9247
+24523.7s 415 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+24523.7s 416 
+24523.7s 417 [CBAM-ResUNet (Seed 64)] Epoch 10/100
+24749.5s 418 Train Loss: 0.4238 | Val Loss: 0.4034 | Val Dice: 0.9302
+24749.5s 419 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+24749.5s 420 
+24749.5s 421 [CBAM-ResUNet (Seed 64)] Epoch 11/100
+24978.4s 422 Train Loss: 0.3908 | Val Loss: 0.3719 | Val Dice: 0.9324
+24978.4s 423 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+24978.4s 424 
+24978.4s 425 [CBAM-ResUNet (Seed 64)] Epoch 12/100
+25208.8s 426 Train Loss: 0.3624 | Val Loss: 0.3452 | Val Dice: 0.9325
+25208.8s 427 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+25208.8s 428 
+25208.8s 429 [CBAM-ResUNet (Seed 64)] Epoch 13/100
+25437.8s 430 Train Loss: 0.3339 | Val Loss: 0.3358 | Val Dice: 0.9338
+25437.9s 431 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+25437.9s 432 
+25437.9s 433 [CBAM-ResUNet (Seed 64)] Epoch 14/100
+25666.2s 434 Train Loss: 0.3120 | Val Loss: 0.3056 | Val Dice: 0.9353
+25666.2s 435 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+25666.2s 436 
+25666.2s 437 [CBAM-ResUNet (Seed 64)] Epoch 15/100
+25892.5s 438 Train Loss: 0.2879 | Val Loss: 0.2868 | Val Dice: 0.9339
+25892.5s 439 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+25892.5s 440 
+25892.5s 441 [CBAM-ResUNet (Seed 64)] Epoch 16/100
+26119.1s 442 Train Loss: 0.2713 | Val Loss: 0.2660 | Val Dice: 0.9370
+26119.1s 443 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+26119.1s 444 
+26119.1s 445 [CBAM-ResUNet (Seed 64)] Epoch 17/100
+26345.5s 446 Train Loss: 0.2563 | Val Loss: 0.2584 | Val Dice: 0.9365
+26345.5s 447 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+26345.5s 448 
+26345.5s 449 [CBAM-ResUNet (Seed 64)] Epoch 18/100
+26573.0s 450 Train Loss: 0.2374 | Val Loss: 0.2403 | Val Dice: 0.9378
+26573.0s 451 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+26573.0s 452 
+26573.0s 453 [CBAM-ResUNet (Seed 64)] Epoch 19/100
+26801.4s 454 Train Loss: 0.2266 | Val Loss: 0.2263 | Val Dice: 0.9375
+26801.4s 455 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+26801.4s 456 
+26801.4s 457 [CBAM-ResUNet (Seed 64)] Epoch 20/100
+27026.5s 458 Train Loss: 0.2150 | Val Loss: 0.2260 | Val Dice: 0.9373
+27026.5s 459 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+27026.5s 460 
+27026.5s 461 [CBAM-ResUNet (Seed 64)] Epoch 21/100
+27251.7s 462 Train Loss: 0.2065 | Val Loss: 0.2215 | Val Dice: 0.9387
+27251.7s 463 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+27251.7s 464 
+27251.7s 465 [CBAM-ResUNet (Seed 64)] Epoch 22/100
+27476.4s 466 Train Loss: 0.1957 | Val Loss: 0.2068 | Val Dice: 0.9382
+27476.4s 467 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+27476.4s 468 
+27476.4s 469 [CBAM-ResUNet (Seed 64)] Epoch 23/100
+27702.0s 470 Train Loss: 0.1881 | Val Loss: 0.1988 | Val Dice: 0.9392
+27702.0s 471 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+27702.0s 472 
+27702.0s 473 [CBAM-ResUNet (Seed 64)] Epoch 24/100
+27928.7s 474 Train Loss: 0.1808 | Val Loss: 0.1901 | Val Dice: 0.9390
+27928.7s 475 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+27928.7s 476 
+27928.7s 477 [CBAM-ResUNet (Seed 64)] Epoch 25/100
+28155.3s 478 Train Loss: 0.1766 | Val Loss: 0.1883 | Val Dice: 0.9388
+28155.3s 479 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+28155.3s 480 
+28155.3s 481 [CBAM-ResUNet (Seed 64)] Epoch 26/100
+28380.9s 482 Train Loss: 0.1714 | Val Loss: 0.1844 | Val Dice: 0.9387
+28381.0s 483 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+28381.0s 484 
+28381.0s 485 [CBAM-ResUNet (Seed 64)] Epoch 27/100
+28606.3s 486 Train Loss: 0.1650 | Val Loss: 0.1789 | Val Dice: 0.9396
+28606.3s 487 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+28606.3s 488 
+28606.3s 489 [CBAM-ResUNet (Seed 64)] Epoch 28/100
+28831.7s 490 Train Loss: 0.1624 | Val Loss: 0.1776 | Val Dice: 0.9386
+28831.7s 491 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+28831.7s 492 
+28831.7s 493 [CBAM-ResUNet (Seed 64)] Epoch 29/100
+29060.5s 494 Train Loss: 0.1585 | Val Loss: 0.1690 | Val Dice: 0.9411
+29060.5s 495 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+29060.5s 496 
+29060.5s 497 [CBAM-ResUNet (Seed 64)] Epoch 30/100
+29289.9s 498 Train Loss: 0.1546 | Val Loss: 0.1674 | Val Dice: 0.9405
+29289.9s 499 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+29289.9s 500 
+29289.9s 501 [CBAM-ResUNet (Seed 64)] Epoch 31/100
+29518.9s 502 Train Loss: 0.1534 | Val Loss: 0.1692 | Val Dice: 0.9391
+29518.9s 503 
+29518.9s 504 [CBAM-ResUNet (Seed 64)] Epoch 32/100
+29748.6s 505 Train Loss: 0.1491 | Val Loss: 0.1687 | Val Dice: 0.9398
+29748.6s 506 
+29748.6s 507 [CBAM-ResUNet (Seed 64)] Epoch 33/100
+29977.9s 508 Train Loss: 0.1475 | Val Loss: 0.1633 | Val Dice: 0.9413
+29977.9s 509 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+29977.9s 510 
+29977.9s 511 [CBAM-ResUNet (Seed 64)] Epoch 34/100
+30208.6s 512 Train Loss: 0.1456 | Val Loss: 0.1664 | Val Dice: 0.9413
+30208.6s 513 
+30208.6s 514 [CBAM-ResUNet (Seed 64)] Epoch 35/100
+30446.2s 515 Train Loss: 0.1439 | Val Loss: 0.1636 | Val Dice: 0.9405
+30446.2s 516 
+30446.2s 517 [CBAM-ResUNet (Seed 64)] Epoch 36/100
+30680.6s 518 Train Loss: 0.1436 | Val Loss: 0.1629 | Val Dice: 0.9416
+30680.6s 519 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+30680.6s 520 
+30680.6s 521 [CBAM-ResUNet (Seed 64)] Epoch 37/100
+30914.9s 522 Train Loss: 0.1400 | Val Loss: 0.1634 | Val Dice: 0.9413
+30914.9s 523 
+30914.9s 524 [CBAM-ResUNet (Seed 64)] Epoch 38/100
+31142.0s 525 Train Loss: 0.1405 | Val Loss: 0.1620 | Val Dice: 0.9410
+31142.0s 526 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+31142.0s 527 
+31142.0s 528 [CBAM-ResUNet (Seed 64)] Epoch 39/100
+31376.3s 529 Train Loss: 0.1397 | Val Loss: 0.1607 | Val Dice: 0.9413
+31376.3s 530 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+31376.3s 531 
+31376.3s 532 [CBAM-ResUNet (Seed 64)] Epoch 40/100
+31607.0s 533 Train Loss: 0.1372 | Val Loss: 0.1610 | Val Dice: 0.9416
+31607.0s 534 
+31607.0s 535 [CBAM-ResUNet (Seed 64)] Epoch 41/100
+31836.2s 536 Train Loss: 0.1352 | Val Loss: 0.1629 | Val Dice: 0.9403
+31836.2s 537 
+31836.2s 538 [CBAM-ResUNet (Seed 64)] Epoch 42/100
+32068.8s 539 Train Loss: 0.1357 | Val Loss: 0.1617 | Val Dice: 0.9409
+32068.8s 540 
+32068.8s 541 [CBAM-ResUNet (Seed 64)] Epoch 43/100
+32296.9s 542 Train Loss: 0.1347 | Val Loss: 0.1573 | Val Dice: 0.9420
+32296.9s 543 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+32296.9s 544 
+32296.9s 545 [CBAM-ResUNet (Seed 64)] Epoch 44/100
+32526.3s 546 Train Loss: 0.1325 | Val Loss: 0.1606 | Val Dice: 0.9411
+32526.3s 547 
+32526.3s 548 [CBAM-ResUNet (Seed 64)] Epoch 45/100
+32752.6s 549 Train Loss: 0.1324 | Val Loss: 0.1591 | Val Dice: 0.9416
+32752.6s 550 
+32752.6s 551 [CBAM-ResUNet (Seed 64)] Epoch 46/100
+32980.9s 552 Train Loss: 0.1319 | Val Loss: 0.1614 | Val Dice: 0.9403
+32980.9s 553 
+32980.9s 554 [CBAM-ResUNet (Seed 64)] Epoch 47/100
+33212.1s 555 Train Loss: 0.1298 | Val Loss: 0.1615 | Val Dice: 0.9405
+33212.1s 556 
+33212.1s 557 [CBAM-ResUNet (Seed 64)] Epoch 48/100
+33443.8s 558 Train Loss: 0.1305 | Val Loss: 0.1559 | Val Dice: 0.9421
+33443.8s 559 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+33443.8s 560 
+33443.8s 561 [CBAM-ResUNet (Seed 64)] Epoch 49/100
+33677.4s 562 Train Loss: 0.1297 | Val Loss: 0.1579 | Val Dice: 0.9420
+33677.4s 563 
+33677.4s 564 [CBAM-ResUNet (Seed 64)] Epoch 50/100
+33910.1s 565 Train Loss: 0.1292 | Val Loss: 0.1592 | Val Dice: 0.9415
+33910.1s 566 
+33910.1s 567 [CBAM-ResUNet (Seed 64)] Epoch 51/100
+34141.3s 568 Train Loss: 0.1276 | Val Loss: 0.1596 | Val Dice: 0.9406
+34141.3s 569 
+34141.3s 570 [CBAM-ResUNet (Seed 64)] Epoch 52/100
+34370.6s 571 Train Loss: 0.1283 | Val Loss: 0.1566 | Val Dice: 0.9419
+34370.6s 572 
+34370.6s 573 [CBAM-ResUNet (Seed 64)] Epoch 53/100
+34598.9s 574 Train Loss: 0.1258 | Val Loss: 0.1553 | Val Dice: 0.9423
+34598.9s 575 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+34598.9s 576 
+34598.9s 577 [CBAM-ResUNet (Seed 64)] Epoch 54/100
+34825.8s 578 Train Loss: 0.1272 | Val Loss: 0.1555 | Val Dice: 0.9429
+34825.8s 579 
+34825.8s 580 [CBAM-ResUNet (Seed 64)] Epoch 55/100
+35051.8s 581 Train Loss: 0.1254 | Val Loss: 0.1575 | Val Dice: 0.9426
+35051.8s 582 
+35051.8s 583 [CBAM-ResUNet (Seed 64)] Epoch 56/100
+35277.7s 584 Train Loss: 0.1262 | Val Loss: 0.1565 | Val Dice: 0.9424
+35277.7s 585 
+35277.7s 586 [CBAM-ResUNet (Seed 64)] Epoch 57/100
+35505.1s 587 Train Loss: 0.1247 | Val Loss: 0.1577 | Val Dice: 0.9416
+35505.1s 588 
+35505.1s 589 [CBAM-ResUNet (Seed 64)] Epoch 58/100
+35734.2s 590 Train Loss: 0.1241 | Val Loss: 0.1564 | Val Dice: 0.9425
+35734.2s 591 
+35734.2s 592 [CBAM-ResUNet (Seed 64)] Epoch 59/100
+35963.8s 593 Train Loss: 0.1232 | Val Loss: 0.1597 | Val Dice: 0.9414
+35963.8s 594 
+35963.8s 595 [CBAM-ResUNet (Seed 64)] Epoch 60/100
+36197.0s 596 Train Loss: 0.1234 | Val Loss: 0.1549 | Val Dice: 0.9426
+36197.0s 597 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+36197.0s 598 
+36197.0s 599 [CBAM-ResUNet (Seed 64)] Epoch 61/100
+36426.5s 600 Train Loss: 0.1221 | Val Loss: 0.1548 | Val Dice: 0.9427
+36426.6s 601 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+36426.6s 602 
+36426.6s 603 [CBAM-ResUNet (Seed 64)] Epoch 62/100
+36656.8s 604 Train Loss: 0.1218 | Val Loss: 0.1569 | Val Dice: 0.9419
+36656.8s 605 
+36656.8s 606 [CBAM-ResUNet (Seed 64)] Epoch 63/100
+36884.9s 607 Train Loss: 0.1221 | Val Loss: 0.1580 | Val Dice: 0.9416
+36884.9s 608 
+36884.9s 609 [CBAM-ResUNet (Seed 64)] Epoch 64/100
+37112.6s 610 Train Loss: 0.1214 | Val Loss: 0.1569 | Val Dice: 0.9424
+37112.6s 611 
+37112.6s 612 [CBAM-ResUNet (Seed 64)] Epoch 65/100
+37342.5s 613 Train Loss: 0.1210 | Val Loss: 0.1600 | Val Dice: 0.9418
+37342.5s 614 
+37342.5s 615 [CBAM-ResUNet (Seed 64)] Epoch 66/100
+37573.9s 616 Train Loss: 0.1206 | Val Loss: 0.1562 | Val Dice: 0.9423
+37573.9s 617 
+37573.9s 618 [CBAM-ResUNet (Seed 64)] Epoch 67/100
+37803.6s 619 Train Loss: 0.1207 | Val Loss: 0.1515 | Val Dice: 0.9441
+37803.6s 620 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+37803.6s 621 
+37803.6s 622 [CBAM-ResUNet (Seed 64)] Epoch 68/100
+38032.5s 623 Train Loss: 0.1194 | Val Loss: 0.1509 | Val Dice: 0.9443
+38032.5s 624 >>> Model saved to /kaggle/working/best_cbam_resunet_seed64.pth
+38032.5s 625 
+38032.5s 626 [CBAM-ResUNet (Seed 64)] Epoch 69/100
+38261.8s 627 Train Loss: 0.1186 | Val Loss: 0.1510 | Val Dice: 0.9445
+38261.8s 628 
+38261.8s 629 [CBAM-ResUNet (Seed 64)] Epoch 70/100
+38491.8s 630 Train Loss: 0.1198 | Val Loss: 0.1512 | Val Dice: 0.9445
+38491.8s 631 
+38491.8s 632 [CBAM-ResUNet (Seed 64)] Epoch 71/100
+38728.4s 633 Train Loss: 0.1187 | Val Loss: 0.1562 | Val Dice: 0.9421
+38728.4s 634 
+38728.4s 635 [CBAM-ResUNet (Seed 64)] Epoch 72/100
+38967.0s 636 Train Loss: 0.1174 | Val Loss: 0.1522 | Val Dice: 0.9438
+38967.0s 637 
+38967.0s 638 [CBAM-ResUNet (Seed 64)] Epoch 73/100
+39200.7s 639 Train Loss: 0.1169 | Val Loss: 0.1532 | Val Dice: 0.9431
+39200.7s 640 
+39200.7s 641 [CBAM-ResUNet (Seed 64)] Epoch 74/100
+39432.5s 642 Train Loss: 0.1174 | Val Loss: 0.1522 | Val Dice: 0.9438
+39432.5s 643 
+39432.5s 644 [CBAM-ResUNet (Seed 64)] Epoch 75/100
+39664.9s 645 Train Loss: 0.1174 | Val Loss: 0.1584 | Val Dice: 0.9420
+39664.9s 646 
+39664.9s 647 [CBAM-ResUNet (Seed 64)] Epoch 76/100
+39895.7s 648 Train Loss: 0.1175 | Val Loss: 0.1510 | Val Dice: 0.9446
+39895.7s 649 
+39895.7s 650 [CBAM-ResUNet (Seed 64)] Epoch 77/100
+40126.8s 651 Train Loss: 0.1160 | Val Loss: 0.1531 | Val Dice: 0.9431
+40126.8s 652 
+40126.8s 653 [CBAM-ResUNet (Seed 64)] Epoch 78/100
+40357.4s 654 Train Loss: 0.1153 | Val Loss: 0.1531 | Val Dice: 0.9435
+40357.4s 655 
+40357.4s 656 [CBAM-ResUNet (Seed 64)] Epoch 79/100
+40590.5s 657 Train Loss: 0.1138 | Val Loss: 0.1532 | Val Dice: 0.9440
+40590.5s 658 
+40590.5s 659 [CBAM-ResUNet (Seed 64)] Epoch 80/100
+40826.9s 660 Train Loss: 0.1157 | Val Loss: 0.1552 | Val Dice: 0.9434
+40826.9s 661 
+40826.9s 662 [CBAM-ResUNet (Seed 64)] Epoch 81/100
+41058.8s 663 Train Loss: 0.1146 | Val Loss: 0.1529 | Val Dice: 0.9439
+41058.8s 664 
+41058.8s 665 [CBAM-ResUNet (Seed 64)] Epoch 82/100
+41290.3s 666 Train Loss: 0.1149 | Val Loss: 0.1555 | Val Dice: 0.9433
+41290.3s 667 
+41290.3s 668 [CBAM-ResUNet (Seed 64)] Epoch 83/100
+41524.6s 669 Train Loss: 0.1141 | Val Loss: 0.1535 | Val Dice: 0.9434
+41524.6s 670 
+41524.6s 671 [CBAM-ResUNet (Seed 64)] Epoch 84/100
+41768.0s 672 Train Loss: 0.1140 | Val Loss: 0.1593 | Val Dice: 0.9427
+41768.0s 673 
+41768.0s 674 [CBAM-ResUNet (Seed 64)] Epoch 85/100
+42011.7s 675 Train Loss: 0.1140 | Val Loss: 0.1554 | Val Dice: 0.9431
+42011.7s 676 
+42011.7s 677 [CBAM-ResUNet (Seed 64)] Epoch 86/100
+42254.5s 678 Train Loss: 0.1133 | Val Loss: 0.1555 | Val Dice: 0.9435
+42254.5s 679 
+42254.5s 680 [CBAM-ResUNet (Seed 64)] Epoch 87/100
+42495.1s 681 Train Loss: 0.1130 | Val Loss: 0.1554 | Val Dice: 0.9438
+42495.1s 682 
+42495.1s 683 [CBAM-ResUNet (Seed 64)] Epoch 88/100
+42732.0s 684 Train Loss: 0.1118 | Val Loss: 0.1567 | Val Dice: 0.9439
+42732.0s 685 
+42732.0s 686 [CBAM-ResUNet (Seed 64)] Epoch 89/100
+42969.0s 687 Train Loss: 0.1132 | Val Loss: 0.1544 | Val Dice: 0.9436
+42969.0s 688 
+42969.0s 689 [CBAM-ResUNet (Seed 64)] Epoch 90/100
+43204.6s 690 Train Loss: 0.1126 | Val Loss: 0.1514 | Val Dice: 0.9451
+43204.6s 691 
+43204.6s 692 [CBAM-ResUNet (Seed 64)] Epoch 91/100

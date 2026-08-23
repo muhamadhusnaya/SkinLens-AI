@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.env/
+ENV/
+# Jupyter
+.ipynb_checkpoints/
+# Data
+/dataverse_files/
+/data/*
+!data/dataset_info.txt
+# Model weights (exclude from repo, use LFS if needed)
+*.pth
+# Large outputs (keep curated results only)
+outputs/
+# Deployment / web app code (not needed for research)
+app/
+hf_deployment/
+# Analisa folder (extra reports)
+analisa/
+# Asset image
+gambar-asset.jpeg
+# Docs – keep only research pipeline
+/docs/*
+!docs/research_pipeline.md
+# OS files
+.DS_Store
+Thumbs.db

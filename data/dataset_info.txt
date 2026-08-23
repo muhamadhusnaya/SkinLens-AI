@@ -1,0 +1,17 @@
+Dataset yang digunakan dalam penelitian ini berasal dari dua sumber publik utama:
+
+1. HAM10000
+   - Sumber: Harvard Dataverse
+   - Isi: citra dermoskopi lesi kulit beserta ground-truth mask segmentasi.
+   - Format: file citra (JPG/PNG) dan mask biner (PNG).
+   - Penggunaan: pelatihan dan evaluasi model segmentasi lesi kulit.
+
+2. ISIC2018 (Task 3)
+   - Sumber: International Skin Imaging Collaboration (ISIC)
+   - Isi: citra dermoskopi dan ground-truth terkait untuk pengujian independen.
+   - Format: file citra (JPG) dan mask/label terkait.
+   - Penggunaan: validasi eksternal dan perbandingan hasil dengan penelitian lain.
+
+Catatan:
+- Dataset tidak disertakan di dalam repositori karena ukuran dan lisensinya.
+- Silakan unduh langsung dari sumber resmi di atas, lalu tempatkan pada folder lokal "data/" sebelum menjalankan notebook.
