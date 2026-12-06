@@ -1,10 +1,19 @@
 Dataset yang digunakan dalam penelitian ini dapat diunduh melalui Kaggle:
 - Kaggle Dataset: https://www.kaggle.com/datasets/nightfury007/ham10000-isic2018-raw
 
-Sumber data meliputi:
-1. HAM10000 (Harvard Dataverse)
-2. ISIC2018 (Task 3)
+Sumber data dan perannya pada eksperimen:
+1. HAM10000 (Harvard Dataverse) — 10.015 pasang citra dermoskopi RGB dan ground-truth mask biner.
+   Digunakan untuk proses training, validasi, dan pengujian kuantitatif (Dice, IoU, Precision, Recall).
+2. ISIC 2018 (Task 3 Test) — 1.511 citra uji dermoskopi (tanpa ground-truth mask segmentasi).
+   Digunakan khusus untuk uji generalisasi kualitatif dan visualisasi Grad-CAM.
+
+Struktur folder lokal yang dibaca oleh notebook (notebooks/v1/ dan notebooks/v2/):
+Letakkan hasil ekstraksi dataset pada folder "dataverse_files/" di root repositori dengan struktur:
+- dataverse_files/HAM10000_images_combined_600x450/        (10.015 citra .jpg)
+- dataverse_files/HAM10000_segmentations_lesion_tschandl/  (10.015 mask _segmentation.png)
+- dataverse_files/HAM10000_metadata                        (metadata lesion_id, digunakan pada v2)
+- dataverse_files/ISIC2018_Task3_Test_Images/              (1.511 citra uji .jpg)
 
 Catatan:
-- Dataset tidak disertakan di dalam repositori karena ukuran dan lisensinya.
-- Silakan unduh langsung dari sumber resmi di atas, lalu tempatkan pada folder lokal "data/" sebelum menjalankan notebook.
+- Dataset mentah tidak disertakan di dalam repositori karena ukuran dan lisensinya.
+- Sesuaikan variabel BASE_DIR pada Cell 2 di notebook jika lokasi penyimpanan lokal Anda berbeda.
